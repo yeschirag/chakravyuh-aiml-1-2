@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+.animate-shake {
+  animation: shake 0.5s ease;
+}
+
+/* Ensure the page background fills the viewport and remove default margins */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+/* Make sure the root can grow and avoid white gaps on tall viewports */
+#root {
+  min-height: 100%;
+}
